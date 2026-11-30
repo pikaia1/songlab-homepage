@@ -1,0 +1,70 @@
+{
+  "name": "Song Laboratory",
+  "short_name": "SONG LAB",
+  "url": "https://www.song-kaist.org",
+  "base_path": "/",
+  "tagline": {
+    "en": "Structural Biology of Epigenetics",
+    "ko": "후성유전학의 구조생물학"
+  },
+  "department": {
+    "en": "Department of Biological Sciences",
+    "ko": "생명과학과"
+  },
+  "institute": {
+    "en": "Korea Advanced Institute of Science and Technology",
+    "ko": "한국과학기술원(KAIST)"
+  },
+  "contact": {
+    "address": {
+      "en": [
+        "KI building, A426",
+        "KAIST",
+        "291 Daehakro",
+        "Daejeon 34141",
+        "Korea"
+      ],
+      "ko": [
+        "대전광역시 유성구 대학로 291",
+        "한국과학기술원(KAIST)",
+        "KI 빌딩 A426호",
+        "우편번호 34141"
+      ]
+    },
+    "lab_phone": "+82-(0)-42-350-2686",
+    "people": [
+      {
+        "role": "admin",
+        "name": "Dabin Shin",
+        "email": "daisy@kaist.ac.kr",
+        "phone": "+82-(0)42-350-4457"
+      },
+      {
+        "role": "pi",
+        "name": "Ji-Joon Song",
+        "email": "songj@kaist.ac.kr",
+        "phone": "+82-(0)42-350-2646"
+      }
+    ]
+  },
+  "links": {
+    "department": "http://bio.kaist.ac.kr",
+    "kaist": "http://www.kaist.ac.kr",
+    "gallery": "https://songj8.wixsite.com/photography"
+  },
+  "banner": {
+    "src": "img/home-banner.jpg",
+    "width": 1600,
+    "height": 868
+  },
+  "logo": {
+    "src": "img/logo.png",
+    "width": 500,
+    "height": 500
+  },
+  "kaist_logo": {
+    "src": "img/kaist-logo.gif",
+    "width": 396,
+    "height": 110
+  }
+}

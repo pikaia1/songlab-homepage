@@ -1,0 +1,23 @@
+[
+  {"page": "general-5-1", "old": "dieases", "new": "disease", "note": "Section heading"},
+  {"page": "home", "old": "Daejon", "new": "Daejeon", "note": "Address"},
+  {"page": "research", "old": "gaining a better understanding the molecular mechanisms", "new": "gaining a better understanding of the molecular mechanisms"},
+  {"page": "research", "old": "fundamental units called nucleosome, which is the target", "new": "fundamental units called nucleosomes, which are the target"},
+  {"page": "research", "old": "recognitions by the multi- protein complexes rather individual subunit", "new": "recognition by the multi-protein complexes rather than individual subunits"},
+  {"page": "research", "old": "in different causative protein", "new": "in different causative proteins"},
+  {"page": "people", "old": "Ji-Joon is professor at Department", "new": "Ji-Joon is a professor at the Department"},
+  {"page": "people", "old": "earned Ph.D. at", "new": "earned a Ph.D. at"},
+  {"page": "people", "old": "Pohang University of Science and Technology and working on Polycomb group proteins", "new": "Pohang University of Science and Technology and is working on Polycomb group proteins."},
+  {"page": "people", "old": "Nayun is a graduate student. KAIST.", "new": "Nayun is a graduate student at KAIST."},
+  {"page": "people", "old": "Pusan National University and working on structure biology", "new": "Pusan National University and is working on structural biology"},
+  {"page": "people", "old": "Hanyang University and working on molecular mechanism of chaperon mediated", "new": "Hanyang University and is working on the molecular mechanism of chaperone-mediated"},
+  {"page": "people", "old": "Gachon university and working on the molecular mechanism of poly Q dependent", "new": "Gachon University and is working on the molecular mechanism of polyQ-dependent"},
+  {"page": "people", "old": "Korea University and working on molecular mechanism", "new": "Korea University and is working on the molecular mechanism"},
+  {"page": "people", "old": "Dongguk university and working on the structure biology of poly Q disease protein", "new": "Dongguk University and is working on the structural biology of polyQ disease protein"},
+  {"page": "people", "old": "Chung-Ang University and working on structure biology", "new": "Chung-Ang University and is working on structural biology"},
+  {"page": "people", "old": "Postdoctoral Fello,", "new": "Postdoctoral Fellow,"},
+  {"page": "people", "old": "Jungmin. Yoon", "new": "Jungmin Yoon"},
+  {"page": "people", "old": "Institute for systems biology", "new": "Institute for Systems Biology"},
+  {"page": "photos", "old": "Oct14, 2022", "new": "Oct. 14, 2022"},
+  {"page": "photos", "old": "May20-21. 2019", "new": "May 20-21, 2019"}
+]

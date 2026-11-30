@@ -1,0 +1,12 @@
+dist/
+_source/
+__pycache__/
+.DS_Store
+# Design references used while building; not part of the website.
+DeSIGN.md
+DESIGN*.md
+# Working notes kept on this computer only.
+REVIEW.md
+HANDOFF.md
+CLAUDE.md
+.claude/

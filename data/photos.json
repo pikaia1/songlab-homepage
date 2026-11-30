@@ -1,0 +1,142 @@
+[
+  {
+    "caption": {
+      "en": "March 3, 2026 @ Jeju",
+      "ko": "2026년 3월 3일, 제주"
+    },
+    "images": [
+      {
+        "src": "img/photos/lab-01.jpg",
+        "width": 1600,
+        "height": 766
+      }
+    ]
+  },
+  {
+    "caption": {
+      "en": "KAIST, May, 2024",
+      "ko": "KAIST, 2024년 5월"
+    },
+    "images": [
+      {
+        "src": "img/photos/lab-02.jpg",
+        "width": 1600,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "caption": {
+      "en": "KAIST, Oct. 14, 2022",
+      "ko": "KAIST, 2022년 10월 14일"
+    },
+    "images": [
+      {
+        "src": "img/photos/lab-03.jpg",
+        "width": 1600,
+        "height": 884
+      }
+    ]
+  },
+  {
+    "caption": {
+      "en": "In the Middle of Pandemic @ KAIST, July 21, 2021",
+      "ko": "팬데믹 한가운데, KAIST, 2021년 7월 21일"
+    },
+    "images": [
+      {
+        "src": "img/photos/lab-04.jpg",
+        "width": 1600,
+        "height": 714
+      }
+    ]
+  },
+  {
+    "caption": {
+      "en": "In the Middle of Pandemic @ KAIST, Mar. 31, 2021",
+      "ko": "팬데믹 한가운데, KAIST, 2021년 3월 31일"
+    },
+    "images": [
+      {
+        "src": "img/photos/lab-05.jpg",
+        "width": 1600,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "caption": {
+      "en": "Busan, May 20-21, 2019",
+      "ko": "부산, 2019년 5월 20~21일"
+    },
+    "images": [
+      {
+        "src": "img/photos/lab-06-a.jpg",
+        "width": 1600,
+        "height": 1065
+      },
+      {
+        "src": "img/photos/lab-06-b.jpg",
+        "width": 1600,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "caption": {
+      "en": "Jeju Island, Jun. 2018",
+      "ko": "제주도, 2018년 6월"
+    },
+    "images": [
+      {
+        "src": "img/photos/lab-07-a.jpg",
+        "width": 1600,
+        "height": 1222
+      },
+      {
+        "src": "img/photos/lab-07-b.jpg",
+        "width": 1600,
+        "height": 1217
+      }
+    ]
+  },
+  {
+    "caption": {
+      "en": "Sweden, Oct. 2017",
+      "ko": "스웨덴, 2017년 10월"
+    },
+    "images": [
+      {
+        "src": "img/photos/lab-08.jpg",
+        "width": 1600,
+        "height": 1203
+      }
+    ]
+  },
+  {
+    "caption": {
+      "en": "Jeju Island, Aug. 2016",
+      "ko": "제주도, 2016년 8월"
+    },
+    "images": [
+      {
+        "src": "img/photos/lab-09.jpg",
+        "width": 1440,
+        "height": 809
+      }
+    ]
+  },
+  {
+    "caption": {
+      "en": "KAIST, Feb. 2014",
+      "ko": "KAIST, 2014년 2월"
+    },
+    "images": [
+      {
+        "src": "img/photos/lab-10.jpg",
+        "width": 1499,
+        "height": 872
+      }
+    ]
+  }
+]

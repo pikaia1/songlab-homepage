@@ -1,0 +1,131 @@
+[
+  {
+    "name": "Jongha Yoon",
+    "degree": "M.S.",
+    "year": 2026
+  },
+  {
+    "name": "Jeewon Lim",
+    "degree": "Ph.D.",
+    "year": 2026
+  },
+  {
+    "name": "Fatima Ezzahrae El Hachiri",
+    "degree": "M.S.",
+    "year": 2026
+  },
+  {
+    "name": "TaeKyeong Jung",
+    "degree": "Ph.D.",
+    "year": 2025,
+    "now": "Postdoctoral Fellow, University of Cambridge, MRC/LMB"
+  },
+  {
+    "name": "Gijeong Kim",
+    "degree": "Ph.D.",
+    "year": 2023,
+    "now": "Postdoctoral Fellow, University of Zurich"
+  },
+  {
+    "name": "Juwon Jang",
+    "degree": "Ph.D.",
+    "year": 2023,
+    "now": "Postdoctoral Fellow/Staff Scientist, ETH Zurich"
+  },
+  {
+    "name": "Eojin Yoon",
+    "degree": "Ph.D.",
+    "year": 2023,
+    "now": "Prazer Therapeutics"
+  },
+  {
+    "name": "Jungmin Yoon",
+    "degree": "Ph.D.",
+    "year": 2023,
+    "now": "KAIST"
+  },
+  {
+    "name": "Hyeongju Kim",
+    "degree": "Ph.D.",
+    "year": 2022,
+    "now": "Postdoctoral Fellow, Harvard Medical School"
+  },
+  {
+    "name": "Saehyun Cho",
+    "degree": "Ph.D.",
+    "year": 2021,
+    "now": "GreenCross"
+  },
+  {
+    "name": "Yoonjung Lee",
+    "degree": "Ph.D.",
+    "year": 2021,
+    "now": "Postdoctoral Fellow, Institute for Systems Biology"
+  },
+  {
+    "name": "Eunhye Lee",
+    "degree": "Ph.D.",
+    "year": 2020,
+    "now": "Postdoctoral Fellow, Harvard Medical School"
+  },
+  {
+    "name": "Seongmin Jang",
+    "degree": "Ph.D.",
+    "year": 2020,
+    "now": "Postdoctoral Fellow, CalTech"
+  },
+  {
+    "name": "Hyeongseok Lee",
+    "degree": "Ph.D.",
+    "year": 2019,
+    "now": "Samsung Biologics"
+  },
+  {
+    "name": "Yejin Lee",
+    "degree": "Ph.D.",
+    "now": "BD, Yuhan USA"
+  },
+  {
+    "name": "Taeyang Jung",
+    "degree": "Ph.D.",
+    "now": "Vironova, Sweden"
+  },
+  {
+    "name": "Kyung-gi Hyun",
+    "degree": "Ph.D."
+  },
+  {
+    "name": "Jihye Park",
+    "degree": "Ph.D.",
+    "now": "Postdoctoral Fellow, Broad Institute"
+  },
+  {
+    "name": "Eunji Kim",
+    "degree": "Ph.D.",
+    "now": "Samsung Biologics"
+  },
+  {
+    "name": "Daegeun Kim",
+    "degree": "Ph.D.",
+    "now": "Samsung Biologics"
+  },
+  {
+    "name": "Sojin An",
+    "degree": "Ph.D.",
+    "now": "Postdoctoral Fellow, University of Michigan"
+  },
+  {
+    "name": "Tenghe Ma",
+    "degree": "Ph.D.",
+    "now": "Assistant Professor, Hebei University of Technology"
+  },
+  {
+    "name": "Jaehee Chung",
+    "degree": "Ph.D."
+  },
+  {
+    "name": "Jungyoon Choi",
+    "degree": "Ph.D.",
+    "now": "Postdoctoral Fellow, University of Oxford"
+  }
+]

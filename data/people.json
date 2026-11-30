@@ -1,0 +1,287 @@
+[
+  {
+    "id": "ji-joon-song",
+    "role": "pi",
+    "name": "Ji-Joon Song, Ph.D.",
+    "title": {
+      "en": "Professor",
+      "ko": "교수"
+    },
+    "email": "songj@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/ji-joon-song.jpg",
+      "width": 480,
+      "height": 480
+    },
+    "bio": {
+      "en": "Ji-Joon is a professor at the Department of Biological Sciences, Korea Advanced Institute of Science and Technology (KAIST), Korea. He graduated from Seoul National University and earned a Ph.D. at Cold Spring Harbor Laboratory and was a research fellow at Harvard Medical School, Massachusetts General Hospital, Boston.",
+      "ko": "한국과학기술원(KAIST) 생명과학과 교수. 서울대학교를 졸업하고 콜드스프링하버연구소(Cold Spring Harbor Laboratory)에서 박사학위를 받았으며, 보스턴의 하버드 의과대학 매사추세츠 종합병원에서 연구원으로 근무했다."
+    }
+  },
+  {
+    "id": "carol-soomin-cho",
+    "role": "research-faculty",
+    "name": "Carol Soomin Cho, Ph.D.",
+    "title": {
+      "en": "Research Associate Professor",
+      "ko": "연구부교수"
+    },
+    "email": "carol.cho@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/carol-soomin-cho.jpg",
+      "width": 480,
+      "height": 480
+    },
+    "bio": {
+      "en": "Carol is a research assistant professor in the Song Lab at KAIST, and is affiliated with the Department of Biological Sciences and the KAIST Institute for the Biocentury. She graduated from Seoul National University and completed her Ph.D. at the University of California, San Francisco (UCSF). After exploring the structural biology and biophysics of cytoskeletal motors, she is now interested in dissecting the structural basis of nucleosome assembly and disassembly.",
+      "ko": "KAIST 송 연구실의 연구교수이며 생명과학과와 KI 바이오센추리 연구소에 소속되어 있다. 서울대학교를 졸업하고 캘리포니아대학교 샌프란시스코(UCSF)에서 박사학위를 받았다. 세포골격 모터 단백질의 구조생물학과 생물물리학을 연구한 뒤, 현재는 뉴클레오솜 조립과 해체의 구조적 기반을 규명하는 데 관심을 두고 있다."
+    }
+  },
+  {
+    "id": "jaehui-park",
+    "role": "postdoc",
+    "name": "Jaehui Park, Ph.D.",
+    "title": {
+      "en": "Postdoctoral Fellow",
+      "ko": "박사후연구원"
+    },
+    "email": "jaehuish@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/jaehui-park.jpg",
+      "width": 476,
+      "height": 480
+    },
+    "bio": {
+      "en": "Jaehui is a postdoctoral fellow in the Song Lab at KAIST. She graduated from Dankook University and earned her Master’s and Ph.D. from the College of Pharmacy, Chungbuk National University. Based on her expertise in structural biology and X-ray crystallography, she is currently searching for novel binding partners of the Huntingtin (HTT) protein to understand its molecular interactions.",
+      "ko": "KAIST 송 연구실의 박사후연구원. 단국대학교를 졸업하고 충북대학교 약학대학에서 석사 및 박사학위를 받았다. 구조생물학과 X선 결정학 전문성을 바탕으로, 헌팅틴(HTT) 단백질의 분자적 상호작용을 이해하기 위해 새로운 결합 파트너를 찾고 있다."
+    }
+  },
+  {
+    "id": "kyungsun-hong",
+    "role": "student",
+    "name": "Kyungsun Hong",
+    "title": {
+      "en": "Graduate Student",
+      "ko": "대학원생"
+    },
+    "email": "lithippo@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/kyungsun-hong.jpg",
+      "width": 480,
+      "height": 480
+    },
+    "bio": {
+      "en": "Kyungsun is a graduate student at KAIST. He graduated from Pohang University of Science and Technology and is working on Polycomb group proteins.",
+      "ko": "KAIST 대학원생. 포항공과대학교(POSTECH)를 졸업했으며 Polycomb 그룹 단백질을 연구한다."
+    }
+  },
+  {
+    "id": "nayun-kim",
+    "role": "student",
+    "name": "Nayun Kim",
+    "title": {
+      "en": "Graduate Student",
+      "ko": "대학원생"
+    },
+    "email": "nayunkim@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/nayun-kim.jpg",
+      "width": 432,
+      "height": 480
+    },
+    "bio": {
+      "en": "Nayun is a graduate student at KAIST. She graduated from Pusan National University and is working on structural biology of plant immunity.",
+      "ko": "KAIST 대학원생. 부산대학교를 졸업했으며 식물 면역의 구조생물학을 연구한다."
+    }
+  },
+  {
+    "id": "woorin-lee",
+    "role": "student",
+    "name": "Woorin Lee",
+    "title": {
+      "en": "Graduate Student",
+      "ko": "대학원생"
+    },
+    "email": "winrl043@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/woorin-lee.jpg",
+      "width": 391,
+      "height": 342
+    },
+    "bio": {
+      "en": "Woorin is a graduate student at KAIST. She graduated from Hanyang University and is working on the molecular mechanism of chaperone-mediated nucleosome assembly.",
+      "ko": "KAIST 대학원생. 한양대학교를 졸업했으며 샤페론이 매개하는 뉴클레오솜 조립의 분자 기전을 연구한다."
+    }
+  },
+  {
+    "id": "sangmin-woo",
+    "role": "student",
+    "name": "Sangmin Woo",
+    "title": {
+      "en": "Graduate Student",
+      "ko": "대학원생"
+    },
+    "email": "wsangmin98@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/sangmin-woo.jpg",
+      "width": 480,
+      "height": 480
+    },
+    "bio": {
+      "en": "Sangmin is a graduate student at KAIST. He graduated from Korea University and is working on the molecular mechanism of chromosome structure remodeling.",
+      "ko": "KAIST 대학원생. 고려대학교를 졸업했으며 염색체 구조 리모델링의 분자 기전을 연구한다."
+    }
+  },
+  {
+    "id": "jaesung-kim",
+    "role": "student",
+    "name": "Jaesung Kim",
+    "title": {
+      "en": "Graduate Student",
+      "ko": "대학원생"
+    },
+    "email": "kjs0317@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/jaesung-kim.jpg",
+      "width": 440,
+      "height": 479
+    },
+    "bio": {
+      "en": "Jaesung is a graduate student at KAIST. He graduated from Gachon University and is working on the molecular mechanism of polyQ-dependent neurodegenerative disease for drug discovery.",
+      "ko": "KAIST 대학원생. 가천대학교를 졸업했으며 신약 개발을 위해 polyQ 의존성 신경퇴행성 질환의 분자 기전을 연구한다."
+    }
+  },
+  {
+    "id": "deukyeong-kim",
+    "role": "student",
+    "name": "Deukyeong Kim",
+    "title": {
+      "en": "Graduate Student",
+      "ko": "대학원생"
+    },
+    "email": "deuk99@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/deukyeong-kim.jpg",
+      "width": 440,
+      "height": 479
+    },
+    "bio": {
+      "en": "Deukyeong is a graduate student at KAIST. He graduated from Kyungpook National University and is working on DNA repair complex and Polycomb group proteins.",
+      "ko": "KAIST 대학원생. 경북대학교를 졸업했으며 DNA 복구 복합체와 Polycomb 그룹 단백질을 연구한다."
+    }
+  },
+  {
+    "id": "junhyeok-shim",
+    "role": "student",
+    "name": "Junhyeok Shim",
+    "title": {
+      "en": "Graduate Student",
+      "ko": "대학원생"
+    },
+    "email": "sim717@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/junhyeok-shim.jpg",
+      "width": 440,
+      "height": 479
+    },
+    "bio": {
+      "en": "Junhyeok is a graduate student at KAIST. He graduated from Dongguk University and is working on the structural biology of polyQ disease protein.",
+      "ko": "KAIST 대학원생. 동국대학교를 졸업했으며 polyQ 질환 단백질의 구조생물학을 연구한다."
+    }
+  },
+  {
+    "id": "jiwoo-kang",
+    "role": "student",
+    "name": "Jiwoo Kang",
+    "title": {
+      "en": "Graduate Student",
+      "ko": "대학원생"
+    },
+    "email": "jiwookang@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/jiwoo-kang.jpg",
+      "width": 452,
+      "height": 480
+    },
+    "bio": {
+      "en": "Jiwoo is a graduate student at KAIST. She graduated from Chung-Ang University and is working on structural biology of plant immunity.",
+      "ko": "KAIST 대학원생. 중앙대학교를 졸업했으며 식물 면역의 구조생물학을 연구한다."
+    }
+  },
+  {
+    "id": "yumi-shin",
+    "role": "technician",
+    "name": "Yumi Shin",
+    "title": {
+      "en": "Senior Technician",
+      "ko": "선임 연구원(테크니션)"
+    },
+    "email": "uandg030@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/yumi-shin.jpg",
+      "width": 480,
+      "height": 480
+    },
+    "bio": {
+      "en": "Yumi is a senior technician at Song Laboratory.",
+      "ko": "송 연구실의 선임 연구원(테크니션)."
+    }
+  },
+  {
+    "id": "mi-kyung-lee",
+    "role": "technician",
+    "name": "Mi Kyung Lee",
+    "title": {
+      "en": "Technician",
+      "ko": "연구원(테크니션)"
+    },
+    "email": "lmk1977@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/mi-kyung-lee.jpg",
+      "width": 480,
+      "height": 480
+    },
+    "bio": {
+      "en": "Mi Kyung is a technician at Song Laboratory.",
+      "ko": "송 연구실의 연구원(테크니션)."
+    }
+  },
+  {
+    "id": "juhyeon-lee",
+    "role": "technician",
+    "name": "Juhyeon Lee",
+    "title": {
+      "en": "Technician",
+      "ko": "연구원(테크니션)"
+    },
+    "email": "uandg030@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/juhyeon-lee.jpg",
+      "width": 354,
+      "height": 354
+    },
+    "bio": {
+      "en": "Juhyeon is a technician at Song Laboratory.",
+      "ko": "송 연구실의 연구원(테크니션)."
+    }
+  },
+  {
+    "id": "dabin-shin",
+    "role": "admin",
+    "name": "Dabin Shin",
+    "title": {
+      "en": "Administrative Assistant",
+      "ko": "행정 담당"
+    },
+    "email": "daisy@kaist.ac.kr",
+    "photo": {
+      "src": "img/people/dabin-shin.jpg",
+      "width": 480,
+      "height": 480
+    },
+    "bio": {
+      "en": "Dabin is an administrative assistant to Song Laboratory.",
+      "ko": "송 연구실의 행정 업무를 담당한다."
+    }
+  }
+]
