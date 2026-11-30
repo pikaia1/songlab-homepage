@@ -98,26 +98,27 @@ The message names the file and the problem, often a missing comma or a misspelle
 Upper and lower case matter in file names. Run `python3 build.py --check` to check without writing files.
 오류 메시지에 파일과 원인이 나옵니다. 파일명의 대소문자도 구분합니다.
 
-## Publishing on GitHub Pages / 게시하기
+## Publishing / 게시하기
 
-Nothing has been published yet. These steps are for later.
+Published at <https://pikaia1.github.io/songlab-homepage/> from the repository [pikaia1/songlab-homepage](https://github.com/pikaia1/songlab-homepage). This preview address is hidden from search engines until the real domain is set.
 
-1. Check unconfirmed content: email addresses, Korean text and photo permissions.
-2. Create a GitHub organization for the lab and a **public** repository (needed for free Pages). Everything committed becomes public. `_source/` and `dist/` are excluded by `.gitignore`.
-3. Push this folder to the `main` branch. In the repository, set **Settings → Pages → Source** to **GitHub Actions**.
-4. Review the site at `https://<owner>.github.io/<repository>/`. Pages there are hidden from search engines until the real domain is set.
+Every change to the `main` branch publishes in a few minutes:
+`main` 브랜치를 수정하면 몇 분 뒤 자동으로 게시됩니다.
 
-After this, editing a file in `data/` on github.com publishes the change in a few minutes.
-이후에는 github.com에서 `data/` 파일을 수정하면 몇 분 뒤 자동으로 반영됩니다.
+- **On github.com:** open a file in `data/`, click the pencil icon, edit and **Commit changes**. / `data/` 파일을 열고 연필 아이콘으로 수정한 뒤 **Commit changes**를 누릅니다.
+- **On this computer:** run `git pull` first, edit, check with `python3 build.py --check`, then commit and `git push`.
+
+If publishing fails, the **Actions** tab shows the message and the site stays as it was. Everything in the repository is public.
+게시에 실패하면 **Actions** 탭에 원인이 표시되고 기존 사이트는 그대로 유지됩니다. 저장소의 모든 내용은 공개됩니다.
 
 ## Moving www.song-kaist.org from Wix / 도메인 이전
 
 1. Find out who controls the domain. A check on 2026-11-30 showed Wix nameservers; the registrar was reported as Network Solutions, expiring 2027-09-18. It may be billed through Wix.
 2. Write down the current DNS records so you can go back. Seen on 2026-11-30: apex `A` 185.230.63.171, .107, .186; `www` `CNAME` pointing to Wix (`wixdns.net`).
-3. Verify the domain in GitHub (organization **Settings → Pages**, add the TXT record shown).
+3. Verify the domain in GitHub (your account **Settings → Pages**, add the TXT record shown).
 4. In the repository, set **Settings → Pages → Custom domain** to `www.song-kaist.org` **before** changing DNS.
 5. Change DNS:
-   - `www` `CNAME` → `<owner>.github.io`
+   - `www` `CNAME` → `pikaia1.github.io`
    - apex `A` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
    - apex `AAAA` → 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153
    - If Wix does not allow these edits, move the nameservers to another DNS provider.
