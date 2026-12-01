@@ -1,6 +1,19 @@
 [
   {
     "caption": {
+      "en": "Fall, 2026@KAIST",
+      "ko": "2026년 가을@KAIST"
+    },
+    "images": [
+      {
+        "src": "img/photos/lab-00.jpg",
+        "width": 1192,
+        "height": 835
+      }
+    ]
+  },
+  {
+    "caption": {
       "en": "March 3, 2026 @ Jeju",
       "ko": "2026년 3월 3일, 제주"
     },
