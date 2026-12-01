@@ -100,7 +100,8 @@ Upper and lower case matter in file names. Run `python3 build.py --check` to che
 
 ## Publishing / 게시하기
 
-Published at <https://pikaia1.github.io/songlab-homepage/> from the repository [pikaia1/songlab-homepage](https://github.com/pikaia1/songlab-homepage). This preview address is hidden from search engines until the real domain is set.
+Published at <https://www.song-kaist.org> from the repository [pikaia1/songlab-homepage](https://github.com/pikaia1/songlab-homepage).
+<https://www.song-kaist.org>에 게시됩니다.
 
 Every change to the `main` branch publishes in a few minutes:
 `main` 브랜치를 수정하면 몇 분 뒤 자동으로 게시됩니다.
@@ -111,20 +112,22 @@ Every change to the `main` branch publishes in a few minutes:
 If publishing fails, the **Actions** tab shows the message and the site stays as it was. Everything in the repository is public.
 게시에 실패하면 **Actions** 탭에 원인이 표시되고 기존 사이트는 그대로 유지됩니다. 저장소의 모든 내용은 공개됩니다.
 
-## Moving www.song-kaist.org from Wix / 도메인 이전
+## Domain / 도메인
 
-1. Find out who controls the domain. A check on 2026-11-30 showed Wix nameservers; the registrar was reported as Network Solutions, expiring 2027-09-18. It may be billed through Wix.
-2. Write down the current DNS records so you can go back. Seen on 2026-11-30: apex `A` 185.230.63.171, .107, .186; `www` `CNAME` pointing to Wix (`wixdns.net`).
-3. Verify the domain in GitHub (your account **Settings → Pages**, add the TXT record shown).
-4. In the repository, set **Settings → Pages → Custom domain** to `www.song-kaist.org` **before** changing DNS.
-5. Change DNS:
-   - `www` `CNAME` → `pikaia1.github.io`
-   - apex `A` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-   - apex `AAAA` → 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153
-   - If Wix does not allow these edits, move the nameservers to another DNS provider.
-6. Switch at a quiet time. Returning visitors may see a security error until GitHub issues the HTTPS certificate (minutes to a day). Then turn on **Enforce HTTPS**.
-7. Keep the Wix site for a few weeks. Cancel only the website plan, **never the domain registration**.
-8. Before switching, check the Wix site for edits made after 2026-11-30 and copy them into `data/`.
+`www.song-kaist.org` moved from Wix to GitHub Pages on 2026-12-01. The DNS records are still edited in Wix (**Domains → Domain Actions → Manage DNS Records**).
+2026-12-01에 도메인을 Wix에서 GitHub Pages로 옮겼습니다. DNS 설정은 계속 Wix에서 관리합니다.
+
+| Record | Host name | Value |
+|---|---|---|
+| `CNAME` | `www` | `pikaia1.github.io` |
+| `A` (four) | empty | 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153 |
+| `TXT` | `_github-pages-challenge-pikaia1` | the code shown by GitHub |
+
+- Keep all of these, including the `TXT` record, which keeps the domain verified. / `TXT` 레코드를 포함해 모두 유지하세요.
+- **Never cancel or let lapse the domain registration** (registrar Network Solutions, expiry seen on 2026-12-01: 2027-09-18). Check that it is billed separately before cancelling any Wix website plan. / **도메인 등록은 해지하지 마세요.** Wix 요금제를 해지하기 전에 도메인이 별도로 결제되는지 확인하세요.
+- GitHub renews the HTTPS certificate by itself while the records stay as above.
+- To go back to Wix: restore `www` `CNAME` → `cdn3.wixdns.net` and apex `A` → 185.230.63.186, .107, .171; remove the custom domain in the repository's **Settings → Pages**; then run **Actions → Deploy website → Run workflow**.
+- After changing or removing the custom domain, run that workflow again so the pages are rebuilt for the new address.
 
 ## Files
 
