@@ -3,6 +3,7 @@
     "id": "hong-2026",
     "year": "2026",
     "citation": "Hong, K.-S., Kim, J., Sung, S., Song, J.J. Cryo-EM structures of Arabidopsis PRC2 histone methyltransferase isoforms reveal a differential regulatory mechanism. Genes & Development (2026)",
+    "journal": "Genes & Development",
     "topic": "chromatin",
     "doi": "10.1101/gad.354043.126"
   },
@@ -10,6 +11,7 @@
     "id": "kim-2026-2",
     "year": "2026",
     "citation": "Kim, W., Yim, Y.-S., Baek, J.-H., Park, Y.S., Song, J.J., Chung, J.-Y., Gim, J., Kim, S.-J., Chun, K.-H. Nuclear Galectin-1 Drives Cancer Progression through O-GlcNAcylation-Dependent Regulation of SOX2. International Journal of Biological Sciences (2026)",
+    "journal": "International Journal of Biological Sciences",
     "topic": "other",
     "doi": "10.7150/ijbs.124928"
   },
@@ -17,6 +19,7 @@
     "id": "kim-2026",
     "year": "2026",
     "citation": "Kim, N., Chae, E., Song, J.J. Plant NLRs are getting into higher-order architectures. The Plant Journal (2026)",
+    "journal": "The Plant Journal",
     "topic": "plant-immunity",
     "doi": "10.1111/tpj.70855"
   },
@@ -24,30 +27,35 @@
     "id": "cho-2026",
     "year": "2026",
     "citation": "Cho, C., Song, J.J., The Journey of Histones: Molecular Mechanisms of the Histone Chaperoning Cascase. Biochemistry (2026).",
+    "journal": "Biochemistry",
     "topic": "chromatin"
   },
   {
     "id": "kaur-2026",
     "year": "2026",
     "citation": "Kaur, N., Cho, C., Samel-Pommerencke, A., Shahnejat-Bushehri, S., Poßling, A., Kuznecova, J., Song, J.J., Ehrenhofer-Murray, A.E. Deposition of CENP-A Cse4 is enhanced by mutations in the AAA+ ATPase domain of ATAD2 Yta7. Genetics (2026)",
+    "journal": "Genetics",
     "topic": "chromatin"
   },
   {
     "id": "lee-2026",
     "year": "2026",
     "citation": "Lee, S., Jang, Y., Kim, Y., Shin, Y., Song, J.J.*, Kim, M.*, Jon, S.*, A Modular Vaccine Platform Against SARS-CoV-2 Based on Self-Assembled Protein Nanoparticles. Advanced Science (2026) (*Co-corresponding authors)",
+    "journal": "Advanced Science",
     "topic": "other"
   },
   {
     "id": "carpentier-2025",
     "year": "2025",
     "citation": "Carpentier, R., Kim, J., Capizzi, M.*, Kim, H.#, Fäßler, F., Hansen, J.M., Kim, M.J., Denarier, E., Bolt, B., Arnal, I., Marcaida, M.J., Peraro, M.D., Kim, D., Schur, F.K.M.*, Song, J.J.*, Humbert, S*. Structure of the Huntingtin-Factin complex reveals its role in cytoskeleton organization. Science Advances (2025) (*Co-corresponding authors) [supported by a grant (RS-2023-00266300) from Korea Health Industry Development Institute (KHIDI)]",
+    "journal": "Science Advances",
     "topic": "neurodegeneration"
   },
   {
     "id": "wan-2025",
     "year": "2025",
     "citation": "Wan, W.-L., Kim, G., Kim, N., Tan, Y.Y., Watari, M., Charoennit, N., Lee, R.R.Q., Phang, I.R.K., Wang, J., Liew, Y.Y., Hu, D., Ng, S.K., Zhang, Y., Jang, I.-C., Song, J.J.*, Chae, E.*. Structural determinants of DANGEROUS MIX 3, an alpha/beta hydrolase that triggers NLR-mediated genetic incompatibility in plants. Molecular Cell (2025) (*Co-corresponding authors)",
+    "journal": "Molecular Cell",
     "topic": "plant-immunity",
     "doi": "10.1016/j.molcel.2025.06.021"
   },
@@ -55,395 +63,461 @@
     "id": "jeong-2025",
     "year": "2025",
     "citation": "Jeong, TK., Frater, R.C.M, Yoon, J.H., Groth, A., Song, J.J. CODANIN-1 sequesters ASF1 by using a histone H3 mimic helix to regulate the histone supply. Nature Communications (2025) [supported by a grant (RS-2023-00266300) from Korea Health Industry Development Institute (KHIDI)]",
+    "journal": "Nature Communications",
     "topic": "chromatin"
   },
   {
     "id": "lee-2025",
     "year": "2025",
     "citation": "Lee, D., Koo, B., Kim, S., Byun, J., Hong, J., Shi, D.,Y, Sun, C.H., Kim, J., Song, J.J., Jaiswal, S., Yoon, S.S., Kim, S., Koh, Y. Increased local DNA methylation disorder in AMLs with DNMT3A-destabilizaing variants and its clinical implication. Nature Communications (2025).",
+    "journal": "Nature Communications",
     "topic": "chromatin"
   },
   {
     "id": "jang-2025",
     "year": "2025",
     "citation": "Jang, J., Kang, Y., Zofall, M., Woo, S., An, S., Cho, C., Grewal, S., Lee, J.Y., Song, J.J. Abo1 ATPase facilitates the dissociation of FACT from chromatin. Nucleic Acids Research (2025) [supported by a grant (RS-2023-00266300) from Korea Health Industry Development Institute (KHIDI)]",
+    "journal": "Nucleic Acids Research",
     "topic": "chromatin"
   },
   {
     "id": "yang-2025",
     "year": "2025",
     "citation": "Yang, H.W., Song, J.Y., Song, J.J., Kim, Y.W., Rockwell, R., Kim, W., Kim, H., Lagarias, C.L., Park, Y.I. Dual-Cys bacteriophytochromes: intermediates in cyanobacterial phytochrome evolution? FEBS Journal (2025).",
+    "journal": "FEBS Journal",
     "topic": "other"
   },
   {
     "id": "ahn-2025",
     "year": "2024",
     "citation": "Ahn, H. et al., Song, J.J., Kim, J., Cho, W.K., Lee, G., Kim, S., Single-molecule analysis reveals that IPMK enhances the DNA-binding activity of the transcription factor SRF. Nucleic Acids Research (2025).",
+    "journal": "Nucleic Acids Research",
     "topic": "chromatin"
   },
   {
     "id": "kim-2024",
     "year": "2024",
     "citation": "Kim, Y., Lee, S., Yoon, J., Shin, Y., Kang, S., Kim, S.Y., Woo, S., Song, J.J. *,Jon, S*. Neoantigen_displaying Protein Nanoparticles as a Therapuetic Cancer Vaccine Against Melanoma. Adv. Healthc. Mater. (2024) (*Co-corresponding authors)",
+    "journal": "Adv. Healthc. Mater.",
     "topic": "other"
   },
   {
     "id": "hong-2024",
     "year": "2024",
     "citation": "Hong, S., Kim, K., Shim, Y.R., Park, J., Choi, S.E., Min, H., Lee, S., Song, J.J., Kang, S.J., Jeong, W.I., Seong, R.H., Kim, S. A non-catalytic role of IPMK is required for PLCγ1 activation in T cell receptor signaling by stabilizing the PLCγ1-Sam68 complex. Cell Commun. Signal. (2024)",
+    "journal": "Cell Commun. Signal.",
     "topic": "other"
   },
   {
     "id": "choi-2024",
     "year": "2024",
     "citation": "Choi S, Lee Y, Park S, Jang SY, Park J, Oh DW, Kim SM, Kim TH, Lee GS, Cho C, Kim BS, Lee D, Kim EH, Cheong HK, Moon JH, Song JJ, Hwang J, Kim MH., Dissemination of pathogenic bacteria is reinforced by a MARTX toxin effector duet. Nature Communications (2024).",
+    "journal": "Nature Communications",
     "topic": "other"
   },
   {
     "id": "shin-2024",
     "year": "2024",
     "citation": "Shin, M., Chang, E., Lee, D., Kim, N., Cho, B., Cha, N., Koranteng, F., Song, J.J., Shim, J., Drosophila immune cells transport oxygen through PPO2 protein phase transition. Nature (2024). [supported by a grant (RS-2023-00266300) from Korea Health Industry Development Institute (KHIDI)]",
+    "journal": "Nature",
     "topic": "other"
   },
   {
     "id": "kim-2024-2",
     "year": "2024",
-    "citation": "Kim, K.J., Kim, G., Bae, J.H., Song, J.J., Kim, H.S., A pH-Responsive Virus-Like Particle as a Protein Cage for a Targeted Delivery. Advanced Heathcare Materials (2024).",
+    "citation": "Kim, K.J., Kim, G., Bae, J.H., Song, J.J., Kim, H.S., A pH-Responsive Virus-Like Particle as a Protein Cage for a Targeted Delivery. Advanced Healthcare Materials (2024).",
+    "journal": "Advanced Healthcare Materials",
     "topic": "other"
   },
   {
     "id": "lee-2023",
     "year": "2023",
     "citation": "Lee, H.S., Bang, I., You J., Jeong, T.K., Kim, C.R., Hwang, M., Kim, J.S., Baek, S.H., Song, J.J., Choi, H.J., Molecular basis for PHF7-mediated ubiquitination of histone H3. Genes & Development (2023).",
+    "journal": "Genes & Development",
     "topic": "chromatin"
   },
   {
     "id": "cho-2023",
     "year": "2023",
     "citation": "Cho, C., Ganser,C., Uchihashi, T., Kato, K., Song, J.J., Structure of Human ATAD2 AAA+ Histone Chaperone Reveals Mechanism of Regulation and Inter-subunit Communication. Communications Biology (2023)",
+    "journal": "Communications Biology",
     "topic": "chromatin"
   },
   {
     "id": "yoo-2023",
     "year": "2023",
     "citation": "Yoo, E., Song, J.J., Caf1 regulates the histone methyltransferase activity of Ash1l by sensing unmodified histone H3. Epigenetics & Chromatin (2023).",
+    "journal": "Epigenetics & Chromatin",
     "topic": "chromatin"
   },
   {
     "id": "shin-2023",
     "year": "2023",
     "citation": "Shin, S., Han, S., Kim, J., Shin, Y., Song, J.J., Hohng, S., Fast, sensitive and specific multiplexed single-molecule detection of circulating tumor DNA. Biosensors and Bioelectronics (2023)",
+    "journal": "Biosensors and Bioelectronics",
     "topic": "other"
   },
   {
     "id": "kim-2023",
     "year": "2023",
     "citation": "Kim, H.S., Bae, J.H, Kim, G., Song, J.J., Kim, H.S., Construction and Functionalization of a Clathrin Assembly for a Targeted Protein Delivery. Small (2023).",
+    "journal": "Small",
     "topic": "other"
   },
   {
     "id": "yu-2023",
     "year": "2023",
     "citation": "Yu, T.G., Cha, J.S., Kim, G., Sohn, Y.K., Yoo, Y., Kim, U., Song, J.J., Cho, H.S., Kim. H.S., Oligomeric states of ASC specks regulate inflammatory responses by inflammasome in the extracellular space. Cell Death Discov. (2023).",
+    "journal": "Cell Death Discov.",
     "topic": "other"
   },
   {
     "id": "kim-2023-2",
     "year": "2023",
     "citation": "Kim, Y., Park, H., Kim, Y., Kim, S.H., Lee, J.H., Yang, H., Kim, S.J., Li, C.M., Lee, H., Na, D.H., Moon, S., Shin, Y., Kam, T.I., Lee, H.W., Kim, S., Song, J.J., Jung, Y.K., Pathogenic Role of RAGE in Tau Transmission and Memory Deficits. Biol. Psychiatry (2023).",
+    "journal": "Biol. Psychiatry",
     "topic": "other"
   },
   {
     "id": "lee-2023-2",
     "year": "2023",
     "citation": "Lee, Y., Kim, H., Barker, D., Vijayvargia, R., Atwal, R.S., Specht, H., Keshishian, H., Carr, S.A., Lee, R., Kwak, Seung, Hyun, K.-G., Loupe, J., MacDonald, M.E., *Song, J.J., *Seong, I.S., Huntingtin turnover: modulation of huntingtin degradation by cAMP-dependent protein kinase A (PKA) phosphorylation of C-HEAT domain Ser2550. Human Mol. Gen. (2023) (*Co-corresponding authors)",
+    "journal": "Human Mol. Gen.",
     "topic": "neurodegeneration"
   },
   {
     "id": "kim-2022",
     "year": "2022",
     "citation": "Kim, H., Lenoir, S., Helfricht, A., Jung, T., Karneva, Z.K., Lee, Y., Beumer, W., van der Horst, G.B., Anthonijsz., H., Buil, L., van der Ham, F., Platenburg, G.J., Purhonen, P., Hebert, H., Humbert, S., Saudou, F., Klein, P., Song, J.J., A pathogenic proteolysis-resistant huntingtin isoform induced by an antisense oligonucleotide maintains huntingtin function in mice. JCI Insight (2022).",
+    "journal": "JCI Insight",
     "topic": "neurodegeneration"
   },
   {
     "id": "heo-2022",
     "year": "2022",
     "citation": "Heo, Y., Yoon, E., Jeon, Y.-E., Yun, J.-H., Ishimoto, N., Woo, H., Park, S.-Y., *Song, J.J., *Lee, W., Cryo-EM structure of the human somatostatin receptor 2 complex with its agonist somatostatin delineates the ligand binding specificity. eLife (2022) (*Co-corresponding authors)",
+    "journal": "eLife",
     "topic": "other"
   },
   {
     "id": "kim-2022-2",
     "year": "2022",
     "citation": "Kim, H.S., Bae, J.H., Kim, G., Song, J.J., Kim, H.S., Construction and Functionalization of a Clathrin Assembly for a Targeted Protein Delivery. Small (2022).",
+    "journal": "Small",
     "topic": "other"
   },
   {
     "id": "kim-2021",
     "year": "2021",
     "citation": "Kim, H., Hyun, K.-g., Lloret, A., Seong, I.S., Song, J.J., Purification of full-length recombinant human huntingtin proteins with allelic series of polyglutamine lengths. STAR Protocols (2021).",
+    "journal": "STAR Protocols",
     "topic": "neurodegeneration"
   },
   {
     "id": "lee-2021",
     "year": "2021",
     "citation": "Lee, E., Kang, C., Purhonen, P., Hebert, H., Bouazoune, K., Hohng, S., Song, J.J., A novel N-terminal region to chromodomain in CHD7 is required for the efficient remodeling activity. Journal of Molecular Biology (2021).",
+    "journal": "Journal of Molecular Biology",
     "topic": "chromatin"
   },
   {
     "id": "kang-2021",
     "year": "2021",
     "citation": "Kang, S., Kim, Y., Shin, Y., *Song, J.J., *Jon, S., Antigen-Presenting, Self-Assembled Protein Nanobarrels as an Adjuvant-Free Vaccine Platform against Influenza Virus. ACS Nano (2021). (*Co-corresponding authors)",
+    "journal": "ACS Nano",
     "topic": "other"
   },
   {
     "id": "cho-2021",
     "year": "2021",
     "citation": "Cho, S., Kim, G., *Song, J.J., *Cho, C., Cryo-EM Structure of Vibrio cholerae aldehyde-alcohol dehydrogenase spirosomes. Biochem Biophys Res Commun. (2021) (*Co-corresponding authors)",
+    "journal": "Biochem Biophys Res Commun.",
     "topic": "other"
   },
   {
     "id": "caron-2021",
     "year": "2021",
     "citation": "Caron, N., Banos, R., Yanick, C., Aly, A., Byrne, L., Smith, E., Xie, Y., Smith, S., Potluri, N., Black, H.F., Casal, L., Ko, S., Cheung, D., Kim, H., Seong, I.S., Wild, E., Song, J.J., Hayden, M., Southwell, A., Mutant huntingtin is cleared from the brain via active mechanisms in Huntington disease. Journal of Neuroscience (2021)",
+    "journal": "Journal of Neuroscience",
     "topic": "neurodegeneration"
   },
   {
     "id": "bae-2021",
     "year": "2021",
     "citation": "Bae, J.-H., Kim, H.-S., Kim, G., Song, J.J., Kim, H.-S., Dendrimer-Like Supramolecular Assembly of Proteins with a Tunable Size and Valency Through Stepwise Iterative Growth. Advanced Science (2021)",
+    "journal": "Advanced Science",
     "topic": "other"
   },
   {
     "id": "kir-2020",
     "year": "2020",
     "citation": "Kir, J., Lee, J.Y., Lee, Y., Kang, C., Shin, S., Lee, E., *Song, J.J., *Hohong, S., Yeast Chd1p unwraps the exit side DNA upon ATP binding to facilitate the nucleosome translocation occurring upon ATP hydrolysis. Biochemistry (2020) (*Co-corresponding authors)",
+    "journal": "Biochemistry",
     "topic": "chromatin"
   },
   {
     "id": "shin-2020",
     "year": "2020",
     "citation": "Shin, S., Jung, Y., Uhm, H., Song, M., Son, S., Goo, J., Jeong, C., Song, J.J., Kim, V.N, Hohong, S., Quantification of purified endogenous miRNAs with high sensitivity and specificity. Nature Communications (2020)",
+    "journal": "Nature Communications",
     "topic": "chromatin"
   },
   {
     "id": "lee-2020",
     "year": "2020",
     "citation": "Lee, S.H., Hyeon, D.Y., Yoon, S.H., Jeong, J.H., Han, S.H., Jang, J.W., Nguyen, M.P., Chi, X.Z., An, S., Hyun, K.G., Jung, H.J., Song, J.J., Bae, S.C., Kim, W.H., Hwang, D.H., Lee, Y.M., RUNX methylation drives hypoxia-induced cell proliferation and antiapoptosis in early tumorigenesis., Cell Death and Differentiation (2020)",
+    "journal": "Cell Death and Differentiation",
     "topic": "chromatin"
   },
   {
     "id": "kim-2020",
     "year": "2020",
     "citation": "Kim, G., Jang, S., Lee, E., Song, J.J., EMPAS: Electron Microcopy Screening for Endogenous Protein Architecture. Molecules & Cells (2020)",
+    "journal": "Molecules & Cells",
     "topic": "other"
   },
   {
     "id": "jung-2020",
     "year": "2020",
     "citation": "Jung, T.*, Shin, B.*, Tamo, G.*, Kim, H.*, Vijayvargia, R., Leitner, A., Marcaida, M.J., Astrorga-Wells, J., Jung, R., Aebersold, R., Dal Peraro, M., Hebert, H., Seong I.S., Song, J.J., The polyglutamine expansion at the N-terminal of huntingtin modulates the dynamic configuration and phosphorylation of the C-terminal HEAT domain. Structure (2020) (*equally contributed)",
+    "journal": "Structure",
     "topic": "neurodegeneration"
   },
   {
     "id": "kim-2020-2",
     "year": "2020",
     "citation": "Kim, G.J, Yang, J.S., Jang, J.W., Choi, J.-S., Roe, A., Byron, O.,Seok, C., Song, J.J., Aldehyde-alcohol dehydrogenase undergoes structural transition to form extended spirosome for substrate channeling. Communications Biology (2020)",
+    "journal": "Communications Biology",
     "topic": "other"
   },
   {
     "id": "lee-2020-2",
     "year": "2020",
     "citation": "Lee, B., Park, S.J., Lee S., Park, S.E., Lee, E., Song, J.J., Byun Y., Kim, S., Identification of the antidepressant vilazodone asan inhibitor of inositol polyphosphate multikinase by structure-based drug repositioning. Molecules & Cells (2020)",
+    "journal": "Molecules & Cells",
     "topic": "other"
   },
   {
     "id": "song-2020",
     "year": "2020",
     "citation": "Song, J., Lee, H.Y., Yang, H.W., Song J.J., Lagarias, J.C., Park, Y.-I., Spectral and photochenimcal diversity of tandem cysteine cynobacterial phytochronmes. Journal of Biological Chemistry (2020).",
+    "journal": "Journal of Biological Chemistry",
     "topic": "other"
   },
   {
     "id": "cho-2019",
     "year": "2019",
     "citation": "Cho, C., Jang, J., Kang, Y., Watanabe, H., Uchihashi, T., Kim, S.J., Kato, K.,Lee, J.Y., Song, J.J., Structural basis of nucleosome assembly by the Abo1 AAA+ ATPase histone chaperone. Nature Communications (2019)",
+    "journal": "Nature Communications",
     "topic": "chromatin"
   },
   {
     "id": "kim-2019",
     "year": "2019",
-    "citation": "Kim G.J., Azmi, L.B., Jang, S., Jung, T., Hebert, H., Roe, A., Byron, O., Song, J.J.,Aldehyde-alcohol dehydrogenase forms a high-order spirosome architecture critical for its activity. Nature Communications (2019)"
+    "citation": "Kim G.J., Azmi, L.B., Jang, S., Jung, T., Hebert, H., Roe, A., Byron, O., Song, J.J.,Aldehyde-alcohol dehydrogenase forms a high-order spirosome architecture critical for its activity. Nature Communications (2019)",
+    "journal": "Nature Communications"
   },
   {
     "id": "jang-2019",
     "year": "2019",
     "citation": "Jang, S. and Song, J.J. ,The big picture of chromatin biology by Cryo-EM. Current Opinion in Structural Biology (2019)",
+    "journal": "Current Opinion in Structural Biology",
     "topic": "chromatin"
   },
   {
     "id": "jang-2019-2",
     "year": "2019",
     "citation": "Jang, S., Kang, C., Yang, H-.S., Jung, T., Hebert, H., Chung, K.Y., Kim, S.J., Hohng, S., Song, J.J., Structrual basis of recognition and destabilization oof histone H2B ubiquitinated nucleosome by DOT1L histone H3 Lys79 methyltransferase. Genes & Development (2019)",
+    "journal": "Genes & Development",
     "topic": "chromatin"
   },
   {
     "id": "lee-2019",
     "year": "2019",
     "citation": "Lee, H., Song, J.J., The crystal structure of Capicua HMG-box domain complexed with the ETV5-DNA and its implications for Capicua-mediated cancers. FEBS Journal (2019)",
+    "journal": "FEBS Journal",
     "topic": "chromatin"
   },
   {
     "id": "lee-2019-2",
     "year": "2019",
     "citation": "Lee, Y.J., Yoon, E.J., Cho, S.H., Schmähling, S., Müller, J., Song, J.J., Structural Basis of MRG15 Mediated-activation of ASH1L Histone Methyltransferase by Reseasing an Auto-inhibitory Loop. Structure (2019)",
+    "journal": "Structure",
     "topic": "chromatin"
   },
   {
     "id": "schmaehling-2018",
     "year": "2018",
     "citation": "Schmaehling, S., Meiler, A., Lee, Y., Mohammed, A., Finkl, K., Tauscher, K., Israel, L., Borath, M., Philippou-Massier, J., Blum, H., Habermann, B., Imhof, A., Song, J.J., Mueller, J., Regulation and function of H3K36 di-methylation by the trithorax-group protein complex AMC. Development (2018)",
+    "journal": "Development",
     "topic": "chromatin"
   },
   {
     "id": "yoon-2018",
     "year": "2018",
     "citation": "Yoon, J.M., Kim, S.J., An, S., Leitner, A., Jung, T.Y., Aebersold, R., Hebert, H., Cho, U.-S., Song, J.J., Integrative structural investigation on the architecture of human Importin4_histone H3/H4_Asf1a complex and its histone H3 tail binding. Journal of Molecular Biology (2018).",
+    "journal": "Journal of Molecular Biology",
     "topic": "chromatin"
   },
   {
     "id": "lee-2018",
     "year": "2018",
     "citation": "Lee, Y., Lim B., Lee, S.W., Lee. W.R., Kim, Y.I., Kim, M., Ju, H., Kim, M.Y., Kang, S.J., Song, J.J.*, Lee, E.*, Kang, C.*, ANKRD9 is associated with tumor suppression as a substrate receptor subunit of ubiquitin ligase. BBA-Molecular Basis of Disease (2018)*co-corresponding authors",
+    "journal": "BBA-Molecular Basis of Disease",
     "topic": "other"
   },
   {
     "id": "shin-2018",
     "year": "2018",
     "citation": "Shin, B., Jung, R., Oh, H., Owens, G., Lee, H., Kwak, S., Lee, R., Cotman, S., Lee, J.M., MacDonald, M., Song, J.J.,Vijayvargia, R., Seong I.S., Novel DNA aptamers that bind to mutant huntingtin and modify its activity. Molecular Therapy-Nucleic Acids (2018)",
+    "journal": "Molecular Therapy-Nucleic Acids",
     "topic": "neurodegeneration"
   },
   {
     "id": "shin-2018-2",
     "year": "2018",
     "citation": "Shin, M., Lee, H.A., Lee, M., Shin, Y., Song, J.J.,Kang, S.W., Nam, D.H., Jeon, E.J., Cho, M., Do, M.J., Park, S.H., Lee, M.S., Jang, J.H., Cho, S.W., Kim, K.S., Lee, H., TANNylation: Heart-targeting Protein Modification Strategy., Nature Biomedical Engineering(2018)",
+    "journal": "Nature Biomedical Engineering",
     "topic": "other"
   },
   {
     "id": "an-2017",
     "year": "2017",
     "citation": "An, S*, Yoon, J.M.*, Kim, H., Song, J.J., Cho, U.-S., Structure-based nuclear importin mechanism of histone H3 and H4 mediated by Kap123. eLife (2017) (*Co-first author)",
+    "journal": "eLife",
     "topic": "chromatin"
   },
   {
     "id": "hyun-2017",
     "year": "2017",
     "citation": "Hyun, K., Noh, Y-.S., Song, J.J., Arabidopsis FRIGIDA stimulates EFS histone H3 Lys 36 methyltransferase activity. Plant Cell Reports (2017).",
+    "journal": "Plant Cell Reports",
     "topic": "chromatin"
   },
   {
     "id": "mushtag-2017",
     "year": "2017",
     "citation": "Mushtag, A.U., Lee, Y., Hwang, E., Bang, J.K., Hong, E., Byun, Y., Song, J.J., Jeon, Y.H., Biophysical characterization of the basic cluster in the transcription repression domain of human MeCP2 with AT-rich DNA. Biochemical and Biophysical Research Communication (2017)",
+    "journal": "Biochemical and Biophysical Research Communication",
     "topic": "chromatin"
   },
   {
     "id": "park-2017",
     "year": "2017",
     "citation": "Park, K.H., An, Y., Jung, Y.Y., Baek, I.Y., Noh, H., Ahn, W.C., Hebert, H., Song, J.J., Kim, J.H., Oh, B.H., Woo, E.J., RNA activation-independent DNA targeting of the Type III CRISPR-Cas system by a Csm complex. EMBO Rep. (2017)",
+    "journal": "EMBO Rep.",
     "topic": "chromatin"
   },
   {
     "id": "cho-2017",
     "year": "2017",
     "citation": "Cho, S.M., Jeoung, S.C., Song, J.-Y., Song, J.J., Park, YI., Hydrophobic Residues near the Bilin Chromophore-Binding Pocket Modulate Spectral Tuning of Insert-Cys Subfamily Cyanobacteriochromes., Scientific Reports (2017)",
+    "journal": "Scientific Reports",
     "topic": "other"
   },
   {
     "id": "kim-2016",
     "year": "2016",
     "citation": "Kim D., Setiaputra, D., Jung, T.Y., Chung, J., Leitner, A., Yoon, J., Febersold, R., Hebert, H., Yip, C.K., Song, J.J., Molecular Architecture of Yeast Chromatin Assembly Factor 1. Scientific Reports (2016)",
+    "journal": "Scientific Reports",
     "topic": "chromatin"
   },
   {
     "id": "hyun-2016",
     "year": "2016",
     "citation": "Hyun, K., Oh, J.E., Park, J.H., Noh, Y.-S., Song, J.J. Structural Analysis of FRIGIDA Flowering-time Regulator. Molecular Plant (2016)",
+    "journal": "Molecular Plant",
     "topic": "chromatin"
   },
   {
     "id": "vijayvargia-2016",
     "year": "2016",
     "citation": "Vijayvargia, R., Epand, R., Leitner, A., Jung, T.Y., Shin, B., Jung, R., Lloret, A., Atwal, R.S., Lee, S., Lee, J.M., Aebersold, R., Hebert, H., *Song, J.J., *Seong, I.S., Huntingtin’s spherical solenoid structure enables polyglutamine tract-dependent modulation of its structure and function. eLife (2016) (*co-corresponding authors)",
+    "journal": "eLife",
     "topic": "neurodegeneration"
   },
   {
     "id": "hyun-2016-2",
     "year": "2016",
     "citation": "Hyun, K., Lee, Y., Yoon, J., Yi H., Song, J.J., Crystal structure of Arabidopsis thaliana SNC1 TIR domain., Biochemical and Biophysical Research Communication (2016)",
+    "journal": "Biochemical and Biophysical Research Communication",
     "topic": "plant-immunity"
   },
   {
     "id": "park-2016",
     "year": "2016",
     "citation": "Park S, Shin Y.M., Seo, J., Song, J.J., Yang, H.S., Highly sensitive and simply operated protease sensor toward point-of-care testing. Analyst (2016) (*co-corresponding authors)",
+    "journal": "Analyst",
     "topic": "other"
   },
   {
     "id": "hyun-2016-3",
     "year": "2016",
     "citation": "Hyun, S.H., Park, D.K., Kang, A., Kim, S., Kim, D., Shin, Y.M., Song, J.J., Yun, W.S., Label-free electrochemical detection of botulinum neurotoxin type E based on its enzymatic activity using interdigitated electrodes. Applied Physics Letters (2016)",
+    "journal": "Applied Physics Letters",
     "topic": "other"
   },
   {
     "id": "lee-2015",
     "year": "2015",
     "citation": "Lee, Y., Song, J.J., Reconstitution and Crystallization of Sir 3/4 in a Complex with Nucleosome. Bulletin of the Korean Chemical Society (2015).",
+    "journal": "Bulletin of the Korean Chemical Society",
     "topic": "chromatin"
   },
   {
     "id": "yoon-2015",
     "year": "2015",
     "citation": "Yoon, J.H., Jo, M.H., White, E.J.F., De, S., Hafner, M., Zucconi, B.E., Abdelmohsen, K., Martindale, J.L., Yang, X., Wood, W.H., Shin, Y.M., Song, J.J., Tuschl, T., Becker, K.G., Wilson, G.M., Hohng, S., Gorospe, M., AUF1 promotes let-7b loading on Argonaute 2. Genes & Development (2015)",
+    "journal": "Genes & Development",
     "topic": "chromatin"
   },
   {
     "id": "jo-2015",
     "year": "2015",
     "citation": "Jo, M.H., Shin, S., Jung, S.-R., Kim, E., *Song, J.J., *Hohong, S. Human Argonaute2 has diverse reaction pathways on target RNAs. Molecular Cell (2015) (*co-corresponding authors)",
+    "journal": "Molecular Cell",
     "topic": "chromatin"
   },
   {
     "id": "cho-2015",
     "year": "2015",
     "citation": "Cho, S.M., Jeoung, S.C., Kupriyanova, E.V., Pronina N.A., Lee, B.W., Jo., S.W., Park, B.S., Choi, S., Song, J.J., Park, Y.I., Genomic survey and biochemical analysis of recombinant candidate cyanobacteriochromes reveals enrichment for near UV/Violet sensors in the halotolerant and alkaliphilic cyanobacterium Microcoleus IPPAS B353. J. Biol. Chem. (2015)",
+    "journal": "J. Biol. Chem.",
     "topic": "other"
   },
   {
     "id": "kang-2014",
     "year": "2014",
     "citation": "Kang, C., Song, J.J., Lee, J., Kim, M.Y., Epigenetics: An emerging player in gastric cancer. World J. Gastroenterol. (2014)",
+    "journal": "World J. Gastroenterol.",
     "topic": "chromatin"
   },
   {
     "id": "kim-2014",
     "year": "2014",
     "citation": "Kim, E., Lee Y., Choi, S., Song, J.J., Structural basis of the phosphorylation dependent complex formation of neurodegenerative disease protein Ataxain-1 and RBM17. Biochemical and Biophysical Research Communication (2014)",
+    "journal": "Biochemical and Biophysical Research Communication",
     "topic": "neurodegeneration"
   },
   {
     "id": "jung-2013",
     "year": "2013",
     "citation": "Jung, S.-R., Kim, E., Hwang, W., Shin, S., Song, J.J.*, Hohng, S.*, Dynamic anchoring of the 3'-end of the guide strand controls the target dissociation of Argonaute-guide complex. J. Am. Chem. Soc. (2013) ( *co-corresponding authors)",
+    "journal": "J. Am. Chem. Soc.",
     "topic": "chromatin"
   },
   {
     "id": "kim-2013",
     "year": "2013",
     "citation": "Kim, E., Lu, S.-C., Zoghbi, H.Y., Song, J.J., Structural basis of protein complex formation and reconfiguration by polyglutamine disease protein ATAXN-1 and Capicua. Genes & Development (2013)",
+    "journal": "Genes & Development",
     "topic": "neurodegeneration"
   },
   {
     "id": "kim-2013-2",
     "year": "2013",
     "citation": "Kim, D.G., Park, J., Kim, S.J., Soh, Y.-M., Kim, H.M., Oh, B.-H., Song, J.J., Brucella Immunogenic BP26 forms a Channel-like Structure. J. Mol. Biol. (2013) Cover Article",
+    "journal": "J. Mol. Biol.",
     "topic": "other",
     "cover": {
       "src": "img/covers/jmb-2013.jpg",
@@ -455,36 +529,42 @@
     "id": "park-2012",
     "year": "2012",
     "citation": "Park, J. Lammers, F., Herr, W., and Song, J.J., HCF-1 self-association via an interdigitated Fn3 structure facilitates transcriptional regulatory complex formation. Proc. Natl. Acad. Sci. U.S.A. (2012)",
+    "journal": "Proc. Natl. Acad. Sci. U.S.A.",
     "topic": "chromatin"
   },
   {
     "id": "cho-2012",
     "year": "2012",
     "citation": "Cho, J.-N., Ryu, J.-Y., Jeong, Y.-M., Park, J., Song, J.J., Amasino, R.M., Noh, B., and Noh, Y.-S. Control of Seed Germination by Light-Induced Histone Arginine Demethylation Activity. Dev. Cell 22, 1-13 (2012)",
+    "journal": "Dev. Cell",
     "topic": "chromatin"
   },
   {
     "id": "lee-2012",
     "year": "2012",
     "citation": "Lee, J.H, Jung, S.C., Bui, L.M., Kang, K.H., Song, J.J., Kim, S.C., Improved production of L-threonine using a DNA scaffold system in Escherichia coli. Appl. Environ. Microbiol. (2012)",
+    "journal": "Appl. Environ. Microbiol.",
     "topic": "other"
   },
   {
     "id": "kim-2011",
     "year": "2011",
     "citation": "Kim, E. and Song, J.J. Diverse ways to be specific:a novel Zn-binding domain confers substrate specificity to UTX/KDM6A histone H3 Lys27 demethylase. Genes & Dev. 25,2223-2226 (2011)",
+    "journal": "Genes & Dev.",
     "topic": "chromatin"
   },
   {
     "id": "an-2011",
     "year": "2011",
     "citation": "An, S., and Song, J.J., The coded functions of noncoding RNAs for gene regulation. Mol. Cells 31 (2011)",
+    "journal": "Mol. Cells",
     "topic": "chromatin"
   },
   {
     "id": "an-2011-2",
     "year": "2011",
     "citation": "An, S., Yeo, K.J., Jeon, Y.H., and Song, J.J., Crystal structure of human histone methyltransferase Ash1L catalytic domain and its implications on the regulatory mechanism., J. Bio. Chem. (2011) Cover Article",
+    "journal": "J. Bio. Chem.",
     "topic": "chromatin",
     "cover": {
       "src": "img/covers/jbc-2011.jpg",
@@ -496,30 +576,35 @@
     "id": "zhao-2010",
     "year": "2010",
     "citation": "Zhao, J., Ohsumi, T.K., Kung, J.T., Grau, D.J., Sarma, K., Song, J.J., Kingston, R.E., Borowsky, M., Lee, L.T., Genome-wide identification of Polycomb-Associated RNAs by RIP-seq., Mol. Cell 40, 939-953 (2010)",
+    "journal": "Mol. Cell",
     "topic": "chromatin"
   },
   {
     "id": "seong-2010",
     "year": "2010",
     "citation": "Seong, I.S., Woda, J.M., Song, J.J., Lloret, A., Abeyranthne, P.D., Woo, C.J., Gregory, G., Lee, J.M., Wheeler, V.C., Walz, T., Kingston, R.E., Gusella, J.F., Conlon, R.A., MacDonald, M.E., Huntingtin facilitates polycomb repressive complex 2., Human Mol. Gen. 19, 573-583 (2010)",
+    "journal": "Human Mol. Gen.",
     "topic": "neurodegeneration"
   },
   {
     "id": "zhao-2008",
     "year": "2008-",
     "citation": "Zhao, J., Sun, B.K., Erwin, J.A., Song, J.J., Lee, J.T., Polycomb proteins targeted by a short repeat RNA to the mouse X-chromosome. Science 322, 750-756(2008)",
+    "journal": "Science",
     "topic": "chromatin"
   },
   {
     "id": "song-2008",
     "year": "2008-",
     "citation": "Song, J.J., Kingston, R.,E. WDR5 interacts with mixed lineage leukemia (MLL) protein via the histone H3-binding pocket., J. Biol. Chem. 283, 34258064 (2008)",
+    "journal": "J. Biol. Chem.",
     "topic": "chromatin"
   },
   {
     "id": "song-2008-2",
     "year": "2008-",
     "citation": "Song, J.J., Garlick, J.D., Kingston, R.E., Structural basis of Histone recognition by p55, Genes & Dev., 22, 1313-1318 (2008). Cover paper",
+    "journal": "Genes & Dev.",
     "topic": "chromatin",
     "cover": {
       "src": "img/covers/genes-dev-2008.jpg",
@@ -531,6 +616,7 @@
     "id": "song-2006",
     "year": "2008-",
     "citation": "Song, J.J., Joshua-Tor, L., Argonaute and RNA – getting into the groove. Curr. Opinion Struct. Biol. 16,5-11 (2006).",
+    "journal": "Curr. Opinion Struct. Biol.",
     "topic": "chromatin",
     "cover": {
       "src": "img/covers/curr-opin-2006.gif",
@@ -542,18 +628,21 @@
     "id": "rivas-2005",
     "year": "2008-",
     "citation": "Rivas, F.V.*, Tolia, N.H.*, Song, J.J.*, Aragon, J.P., Liu, J., Hannon, G.J., Joshua-Tor, L., Purified Argonaute2 and siRNA form recombinant human RISC. Nat. Struct. Mol. Biol. 21, 240-249 (2005). (*contributed equally)",
+    "journal": "Nat. Struct. Mol. Biol.",
     "topic": "chromatin"
   },
   {
     "id": "liu-2004",
     "year": "2008-",
     "citation": "Liu, J., Carmell, M. A., Rivas, F. V., Marsden, C. G., Thomson, J. M., Song, J. J., Hammond, S. M., Joshua-Tor, L., Hannon, G.J., Argonaute2 is the catalytic engine of mammalian RNAi, Science 305, 1437-1441(2004).",
+    "journal": "Science",
     "topic": "chromatin"
   },
   {
     "id": "song-2004",
     "year": "2008-",
     "citation": "Song, J. J., Smith, S. K., Hannon, G. J., Joshua-Tor, L., Crystal structure of Argonaute and its implications for RISC Slicer activity. Science 305, 1434-1437(2004). Cover Research article",
+    "journal": "Science",
     "topic": "chromatin",
     "cover": {
       "src": "img/covers/science-2004.jpg",
@@ -565,30 +654,35 @@
     "id": "song-2003",
     "year": "2008-",
     "citation": "Song, J. J., Liu J., Tolia, N.H., Schneiderman, J., Smith, S.K., Martienssen, R.A., Hannon, G.J., Joshua-Tor, L., The crystal structure of the Argonaute2 PAZ domain reveals an RNA binding motif in RNAi effector complexes, Nat. Struct. Biol. 10, 1026-1032(2003).",
+    "journal": "Nat. Struct. Biol.",
     "topic": "chromatin"
   },
   {
     "id": "song-2001",
     "year": "2008-",
     "citation": "Song, J. J., Kim, M. K., Hur, E., Park, H., Eom, S. H., Crystallization and preliminary X-ray crystallographic analysis of bHLH domain of Aryl Hydrocarbon Receptor Nucleus Translocator, Prot. Pep. Lett. 8, 419-422(2001).",
+    "journal": "Prot. Pep. Lett.",
     "topic": "other"
   },
   {
     "id": "wang-2001",
     "year": "2008-",
     "citation": "Wang, J., Song, J. J., Seong, I. S., Franklin, M. C., Kamtekar, S., Eom, S. H., Chung, C. H., Nucleotide-dependent conformational changes in a protease-associated ATPase HslU, Structure 9, 1107-1116(2001).",
+    "journal": "Structure",
     "topic": "other"
   },
   {
     "id": "wang-2001-2",
     "year": "2008-",
     "citation": "Wang, J., Song, J. J., Franklin, M. C., Kamtekar, S., Im, Y. J., Rho, S. H., Seong, I. S., Lee, C. S., Chung, C. H., Eom, S. H., Crystal structures of the HslVU peptidase-ATPase complex reveal an ATP-dependent proteolysis mechanism, Structure 9, 177-84(2001).",
+    "journal": "Structure",
     "topic": "other"
   },
   {
     "id": "song-2000",
     "year": "2008-",
     "citation": "Song, J. J., Lee, C. S., Kim, Y. S., Kim, J. J., Im, Y. J., Kim, H. H., Yoo, S. J., Seong, I. S., Chung, C. H., and Eom, S. H., Crystallization and preliminary X-ray crystallographic studies of HslU mutant in Escherichia coli, Bull. Korean Chem. Soc. 21, 747-748(2000).",
+    "journal": "Bull. Korean Chem. Soc.",
     "topic": "other"
   }
 ]

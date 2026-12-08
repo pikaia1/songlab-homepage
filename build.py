@@ -161,7 +161,9 @@ def load_all():
 
     for i, p in enumerate(d["publications"], 1):
         where = "publications.json entry %d (%s)" % (i, p.get("id", "?"))
-        fields(p, where, ("id", "year", "citation"), ("topic", "cover", "doi"))
+        fields(p, where, ("id", "year", "citation"), ("journal", "topic", "cover", "doi"))
+        if "journal" in p and p["journal"] not in p["citation"]:
+            raise BuildError("%s: journal must be written exactly as in the citation" % where)
         if "topic" in p and p["topic"] not in TOPICS:
             raise BuildError("%s: topic must be one of %s" % (where, ", ".join(TOPICS)))
         if not re.fullmatch(r"[a-z0-9-]+", p["id"]):
@@ -326,11 +328,29 @@ def structure_image(page, structure, attrs=' loading="lazy"'):
         e(page.pick(structure["title"])[0]), attrs)
 
 
+# "Song, J.J.", also written "Song J.J.", "Song, J. J." or "Song JJ"
+PI_NAME = re.compile(r"\bSong,? J\.? ?J\b\.?")
+
+
+def bold_citation(paper):
+    """Escape a citation, with the PI's name and the journal in bold."""
+    text = paper["citation"]
+    spans = [m.span() for m in PI_NAME.finditer(text)]
+    if paper.get("journal"):
+        start = text.rfind(paper["journal"])
+        spans.append((start, start + len(paper["journal"])))
+    out, done = [], 0
+    for start, end in sorted(spans):
+        out.append("%s<b>%s</b>" % (e(text[done:start]), e(text[start:end])))
+        done = end
+    return "".join(out) + e(text[done:])
+
+
 def citation_item(page, paper):
     cover = ""
     if "cover" in paper:
         cover = page.img(paper["cover"], page.d["ui"]["cover_alt"][page.lang])
-    text = e(paper["citation"])
+    text = bold_citation(paper)
     if paper.get("doi"):
         text += " " + external("https://doi.org/" + paper["doi"], "DOI")
     return '<li id="%s"%s><p lang="en">%s</p>%s</li>' % (

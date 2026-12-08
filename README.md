@@ -40,6 +40,7 @@ Put it at the top of `data/publications.json` / 파일 맨 위에 넣습니다.
   "id": "kim-2027",
   "year": "2027",
   "citation": "Kim, A., Song, J.J. Title of the paper. Journal (2027).",
+  "journal": "Journal",
   "topic": "chromatin",
   "doi": "10.0000/example"
 },
@@ -47,6 +48,7 @@ Put it at the top of `data/publications.json` / 파일 맨 위에 넣습니다.
 
 - `id`: any unique name, using `a-z`, `0-9`, `-` / 겹치지 않는 이름
 - `topic`: `chromatin`, `neurodegeneration`, `plant-immunity` or `other` (optional / 생략 가능)
+- `journal`: the journal name exactly as written in `citation`; it is shown in bold, as is "Song, J.J." (optional) / 인용문에 쓴 그대로의 학술지명. 굵게 표시됩니다.
 - `doi`, `cover`: optional / 생략 가능. `"cover": {"src": "img/covers/name.jpg"}`
 
 ### Add a member / 구성원 추가
