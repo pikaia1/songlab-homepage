@@ -85,5 +85,137 @@
     "journal": "Science",
     "year": 2004,
     "doi": "10.1126/science.1102514"
+  },
+  {
+    "pdb": "8GN5",
+    "use": "gallery",
+    "title": {
+      "en": "Designed pH-responsive P22 virus-like particle",
+      "ko": "pH 반응성으로 설계한 P22 바이러스 유사 입자"
+    },
+    "paper": "kim-2024-2",
+    "journal": "Advanced Healthcare Materials",
+    "year": 2024,
+    "doi": "10.1002/adhm.202302656"
+  },
+  {
+    "pdb": "7BVP",
+    "use": "gallery",
+    "title": {
+      "en": "Extended aldehyde-alcohol dehydrogenase spirosome",
+      "ko": "신장된 알데히드-알코올 탈수소효소 스피로솜"
+    },
+    "paper": "kim-2020-2",
+    "journal": "Communications Biology",
+    "year": 2020,
+    "doi": "10.1038/s42003-020-1030-1"
+  },
+  {
+    "pdb": "6JRP",
+    "use": "gallery",
+    "title": {
+      "en": "Capicua HMG-box bound to ETV5 DNA",
+      "ko": "ETV5 DNA에 결합한 Capicua HMG-box"
+    },
+    "paper": "lee-2019",
+    "journal": "FEBS Journal",
+    "year": 2019,
+    "doi": "10.1111/febs.15008"
+  },
+  {
+    "pdb": "5XBK",
+    "use": "gallery",
+    "title": {
+      "en": "Importin4 bound to the histone H3 tail",
+      "ko": "히스톤 H3 꼬리에 결합한 Importin4"
+    },
+    "paper": "yoon-2018",
+    "journal": "Journal of Molecular Biology",
+    "year": 2018,
+    "doi": "10.1016/j.jmb.2018.01.015"
+  },
+  {
+    "pdb": "5H3C",
+    "use": "gallery",
+    "title": {
+      "en": "TIR domain of the plant immune receptor SNC1",
+      "ko": "식물 면역 수용체 SNC1의 TIR 도메인"
+    },
+    "paper": "hyun-2016-2",
+    "journal": "Biochemical and Biophysical Research Communications",
+    "year": 2016,
+    "doi": "10.1016/j.bbrc.2016.11.004"
+  },
+  {
+    "pdb": "5CH6",
+    "use": "gallery",
+    "title": {
+      "en": "FRIGIDA flowering-time regulator",
+      "ko": "개화 시기 조절인자 FRIGIDA"
+    },
+    "paper": "hyun-2016",
+    "journal": "Molecular Plant",
+    "year": 2016,
+    "doi": "10.1016/j.molp.2015.11.009"
+  },
+  {
+    "pdb": "3EMH",
+    "use": "gallery",
+    "title": {
+      "en": "WDR5 bound to an MLL peptide",
+      "ko": "MLL 펩타이드에 결합한 WDR5"
+    },
+    "paper": "song-2008",
+    "journal": "Journal of Biological Chemistry",
+    "year": 2008,
+    "doi": "10.1074/jbc.M806900200"
+  },
+  {
+    "pdb": "3C9C",
+    "use": "gallery",
+    "title": {
+      "en": "p55 bound to histone H4",
+      "ko": "히스톤 H4에 결합한 p55"
+    },
+    "paper": "song-2008-2",
+    "journal": "Genes & Development",
+    "year": 2008,
+    "doi": "10.1101/gad.1653308"
+  },
+  {
+    "pdb": "1R6Z",
+    "use": "gallery",
+    "title": {
+      "en": "Argonaute2 PAZ domain (MBP fusion)",
+      "ko": "Argonaute2 PAZ 도메인 (MBP 융합)"
+    },
+    "paper": "song-2003",
+    "journal": "Nature Structural Biology",
+    "year": 2003,
+    "doi": "10.1038/nsb1016"
+  },
+  {
+    "pdb": "8YAO",
+    "use": "gallery",
+    "title": {
+      "en": "Huntingtin–actin dimer complex",
+      "ko": "헌팅틴–액틴 이합체 복합체"
+    },
+    "paper": "carpentier-2025",
+    "journal": "Science Advances",
+    "year": 2025,
+    "doi": "10.1126/sciadv.adw4124"
+  },
+  {
+    "pdb": "1G4B",
+    "use": "gallery",
+    "title": {
+      "en": "HslVU protease–ATPase without nucleotide",
+      "ko": "뉴클레오티드가 없는 HslVU 단백질분해효소–ATPase"
+    },
+    "paper": "wang-2001-2",
+    "journal": "Structure",
+    "year": 2001,
+    "doi": "10.1016/S0969-2126(01)00570-6"
   }
 ]

@@ -3,6 +3,7 @@
   "nav_people": {"en": "People", "ko": "구성원"},
   "nav_publications": {"en": "Publications", "ko": "논문"},
   "nav_photos": {"en": "Photos", "ko": "사진"},
+  "nav_structures": {"en": "Structural Gallery", "ko": "구조 갤러리"},
   "nav_contact": {"en": "Contact", "ko": "연락처"},
   "nav_menu": {"en": "Menu", "ko": "메뉴"},
   "nav_label": {"en": "Main", "ko": "주 메뉴"},
@@ -22,6 +23,8 @@
   "all_publications": {"en": "All publications", "ko": "전체 논문"},
   "structures_eyebrow": {"en": "Protein Data Bank", "ko": "Protein Data Bank"},
   "structures_title": {"en": "Structures from the lab", "ko": "연구실에서 규명한 구조"},
+  "structures_page_title": {"en": "Structural Gallery", "ko": "구조 갤러리"},
+  "all_structures": {"en": "All structures", "ko": "모든 구조 보기"},
   "paper": {"en": "Paper", "ko": "논문"},
   "banner_alt": {"en": "Lab members writing “SONG Lab” with sparklers on a beach at night, a lit bridge behind them", "ko": "야경의 다리 앞 해변에서 불꽃으로 “SONG Lab”을 쓰는 연구실 구성원들"},
 

@@ -199,8 +199,8 @@ def load_all():
         bilingual(s["title"], where + " title")
         if not re.fullmatch(r"[0-9][A-Z0-9]{3}", s["pdb"]):
             raise BuildError("%s: pdb should look like 6JMA" % where)
-        if s["use"] not in ("hero", "featured"):
-            raise BuildError("%s: use must be hero or featured" % where)
+        if s["use"] not in ("hero", "featured", "gallery"):
+            raise BuildError("%s: use must be hero, featured or gallery" % where)
         if s["paper"] not in papers:
             raise BuildError("%s: no publication with id %r" % (where, s["paper"]))
         hint = where + " (run tools/fetch_structures.py)"
@@ -256,7 +256,7 @@ def external(url, label, cls=""):
 
 def header(page):
     items = [("research/", "nav_research"), ("people/", "nav_people"),
-             ("publication/", "nav_publications"), ("photos/", "nav_photos")]
+             ("publication/", "nav_publications"), ("structures/", "nav_structures"), ("photos/", "nav_photos")]
     links = "".join(
         '<li><a class="pill" href="%s"%s>%s</a></li>' % (
             page.link(path), ' aria-current="page"' if page.path.startswith(path) else "", page.t(key))
@@ -362,6 +362,12 @@ def first_sentences(text, count=2):
     return " ".join(parts[:count])
 
 
+def structure_card(page, structure, heading="h3"):
+    return '<li><div class="card-art">%s</div>%s<p>%s<br>%s</p></li>' % (
+        structure_image(page, structure), page.tag(heading, structure["title"]),
+        rcsb(structure), paper_link(page, structure))
+
+
 def home(page):
     d, site = page.d, page.d["site"]
     hero = next(s for s in d["structures"] if s["use"] == "hero")
@@ -375,10 +381,7 @@ def home(page):
             '<div class="card-art">%s</div>' % structure_image(page, art) if art else "",
             page.tag("h3", section["title"]), lang, e(first_sentences(body)),
             page.link("research/"), section["id"], page.t("read_more")))
-    gallery = "".join(
-        '<li><div class="card-art">%s</div>%s<p>%s<br>%s</p></li>' % (
-            structure_image(page, s), page.tag("h3", s["title"]), rcsb(s), paper_link(page, s))
-        for s in d["structures"] if s["use"] == "featured")
+    gallery = "".join(structure_card(page, s) for s in d["structures"] if s["use"] == "featured")
     recent = "".join(citation_item(page, p) for p in d["publications"][:RECENT])
     return """<section class="hero">
 <div class="wrap hero-grid">
@@ -401,7 +404,7 @@ def home(page):
 <div class="wrap narrow"><h2>%s</h2><ul class="papers">%s</ul><p class="center"><a class="pill tint" href="%s">%s</a></p></div>
 </section>
 <section class="band">
-<div class="wrap"><p class="eyebrow">%s</p><h2>%s</h2><ul class="gallery">%s</ul></div>
+<div class="wrap"><p class="eyebrow">%s</p><h2>%s</h2><ul class="gallery">%s</ul><p class="center"><a class="pill glass" href="%s">%s</a></p></div>
 </section>
 <div class="banner">%s</div>
 <section class="band" id="contact">
@@ -415,7 +418,7 @@ def home(page):
         page.t("pause"), page.t("play"), page.t("pause"),
         page.t("areas_eyebrow"), page.t("areas_title"), "".join(cards),
         page.t("recent_title"), recent, page.link("publication/"), page.t("all_publications"),
-        page.t("structures_eyebrow"), page.t("structures_title"), gallery,
+        page.t("structures_eyebrow"), page.t("structures_title"), gallery, page.link("structures/"), page.t("all_structures"),
         page.img(site["banner"], d["ui"]["banner_alt"][page.lang]),
         page.t("contact_title"), contact(page))
 
@@ -487,6 +490,14 @@ def publications(page, topic=None):
     return page_head(heading, extra) + '<div class="wrap narrow">%s</div>' % body
 
 
+def structure_gallery(page):
+    """Every structure, newest first; entries of one paper stay together."""
+    order = {p["id"]: i for i, p in enumerate(page.d["publications"])}
+    entries = sorted(page.d["structures"], key=lambda s: (-s["year"], order[s["paper"]], s["pdb"]))
+    cards = "".join(structure_card(page, s, "h2") for s in entries)
+    return page_head(page.t("structures_page_title")) + '<div class="wrap"><ul class="gallery">%s</ul></div>' % cards
+
+
 def photos(page):
     out = []
     for group in page.d["photos"]:
@@ -500,7 +511,7 @@ def photos(page):
 
 # ---------------------------------------------------------------- output
 
-def render(page, title, content, template, dark=False, absolute_root=None):
+def render(page, title, content, template, dark=False, viewer=False, absolute_root=None):
     site = page.d["site"]
     if absolute_root is not None:
         page.root = absolute_root
@@ -518,7 +529,7 @@ def render(page, title, content, template, dark=False, absolute_root=None):
     if absolute_root is not None or site["base_path"] != "/":
         meta += '<meta name="robots" content="noindex">'
     scripts = "".join('<script src="%sassets/js/%s" defer></script>' % (page.root, name)
-                      for name in ("mol.js", "viewer.js")) if dark else ""
+                      for name in ("mol.js", "viewer.js")) if viewer else ""
     return template.substitute(
         lang=page.lang, title=e(full), description=e(description), meta=meta, root=page.root,
         body_class="dark" if dark else "light-page", skip=page.t("skip"), header=header(page),
@@ -540,11 +551,13 @@ def build(out):
         ui = {k: v.get(lang) or v["en"] for k, v in d["ui"].items()}
         pages = [("", "", home), ("research/", ui["research_title"], research),
                  ("people/", ui["people_title"], people), ("publication/", ui["publications_title"], publications),
-                 ("photos/", ui["photos_title"], photos)]
+                 ("photos/", ui["photos_title"], photos),
+                 ("structures/", ui["structures_page_title"], structure_gallery)]
         pages += [("publication/%s/" % t, ui["topic_" + t], lambda page, t=t: publications(page, t)) for t in TOPICS]
         for path, title, make in pages:
             page = Page(d, lang, path)
-            write(out, page.dir + "index.html", render(page, title, make(page), template, dark=path == ""))
+            write(out, page.dir + "index.html", render(page, title, make(page), template,
+                                                    dark=path in ("", "structures/"), viewer=path == ""))
             urls.append("%s/%s" % (site["url"], page.dir))
 
     # GitHub Pages serves 404.html for any unknown address, so its links must be absolute.

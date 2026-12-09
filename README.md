@@ -21,7 +21,7 @@ Open <http://localhost:8931>. 브라우저에서 위 주소를 여세요. 내용
 | `data/publications.json` | Papers, newest first / 논문(최신순) |
 | `data/research.json` | Research descriptions / 연구 소개 |
 | `data/photos.json` | Group photos / 단체 사진 |
-| `data/structures.json` | Structures on the home page / 홈의 구조 그림 |
+| `data/structures.json` | Structures: home page and Structural Gallery / 홈과 구조 갤러리의 구조 그림 |
 | `data/site.json` | Address, phones, links, home photo / 주소, 전화, 링크 |
 | `data/ui.json` | Menu and button words / 메뉴와 버튼 문구 |
 | `assets/img/` | Images / 이미지 |
@@ -88,11 +88,13 @@ When someone leaves, remove them here and add a line to `data/alumni.json`:
 
 ### Add a structure / 구조 추가
 
+The gallery normally shows one representative structure per paper. / 보통 논문당 대표 구조 하나만 올립니다.
 Add an entry to `data/structures.json` (`paper` is the paper's `id`), then run
 `python3 tools/fetch_structures.py` and commit the new files in `assets/structures/`.
 This needs [UCSF ChimeraX](https://www.cgl.ucsf.edu/chimerax/) and Google Chrome on your computer (set `CHIMERAX` or `CHROME` to the program file if they are not found). Building the site needs neither.
 구조 그림을 새로 만들 때만 ChimeraX와 Chrome이 필요합니다.
 Exactly one entry has `"use": "hero"` (the rotating one). / 회전하는 대표 구조는 하나만 지정합니다.
+`"featured"` shows on the home page and in the Structural Gallery, `"gallery"` only in the gallery. / `featured`는 홈과 갤러리에, `gallery`는 갤러리에만 표시됩니다.
 
 ## If the build fails / 빌드가 실패하면
 
